@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { createPageUrl } from "../../utils";
 import { motion } from "framer-motion";
-import { Hotel, MapPin, Calendar, Gift, Menu, Compass, X } from "lucide-react";
+import { Hotel, MapPin, Calendar, Gift, Menu, Compass, X, Utensils  } from "lucide-react";
 
 const navItems = [
   { name: "Accommodations", icon: Hotel, label: "Accommodations" },
@@ -10,6 +10,7 @@ const navItems = [
   { name: "Schedules", icon: Calendar, label: "Schedules" },
   { name: "Registry", icon: Gift, label: "Registry" },
   { name: "LocalAttractions", icon: Compass, label: "Local Attractions" },
+  { name: "Restaurants", icon: Utensils, label: "Restaurants" },
 ];
 
 export default function Sidebar({ currentPage }) {
