@@ -69,7 +69,7 @@ export default function RestaurantCard({
       {/* Footer */}
       {rating && (
         <div className="flex justify-between items-center text-sm text-gray-500">
-          <span>⭐ {rating}</span>
+          <span>{rating}</span>
         </div>
       )}
     </motion.div>
