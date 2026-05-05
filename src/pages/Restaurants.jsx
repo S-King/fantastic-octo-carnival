@@ -9,7 +9,7 @@ const restaurants = [
       "Hidden gem behind the main strip with amazing wood fire pizza and more refined fish and meat dishes.",
     url: "https://www.google.com/maps/search/?api=1&query=Mar+y+Fuego+Samara+Costa+Rica",
     priceRange: "$$$",
-    tags: ["Great Pizza", "Great Fish and Steak", "One of our favorites"],
+    tags: ["Great Pizza", "Great Fish and Steak", "One of our Favorites"],
     rating: "⭐⭐⭐⭐⭐"
   },
   {
@@ -18,16 +18,16 @@ const restaurants = [
       "On the beach spot with great breakfast and a huge variety of dishes for lunch and dinner.",
     url: "https://www.google.com/maps/search/?api=1&query=Gusto+Samara+Costa+Rica",
     priceRange: "$$",
-    tags: ["Great Breakfast", "On the beach", "Lots of variety"],
+    tags: ["Great Breakfast", "On the Beach", "Lots of Variety"],
     rating: "⭐⭐⭐⭐"
   },
   {
     name: "El Lagarto Steak House & Seafood",
     description:
-      "Best steak in town. Great dishes all around from Steak to Seafood.",
+      "Best steak in town. Great dishes all around from steak to seafood.",
     url: "https://www.google.com/maps/search/?api=1&query=El+Lagarto+Samara+Costa+Rica",
     priceRange: "$$$",
-    tags: ["Best Steaks", "Lots of variety", "On the beach"],
+    tags: ["Best Steaks", "Lots of Variety", "On the Beach"],
     rating: "⭐⭐⭐⭐⭐"
   },
   {
@@ -63,7 +63,7 @@ const restaurants = [
       "Best ceviche in town, right at the end of the main strip through town.",
     url: "https://www.google.com/maps/search/?api=1&query=Sheriff+Rustic+Samara+Costa+Rica",
     priceRange: "$$",
-    tags: ["Great Ceviche", "On the beach"],
+    tags: ["Great Ceviche", "On the Beach"],
     rating: "⭐⭐⭐"
   },
   {
@@ -81,7 +81,7 @@ const restaurants = [
       "Only tried once but a very cool spot for dinner on the beach and fish was amazing.",
     url: "https://www.google.com/maps/search/?api=1&query=Restaurante+Bahia+Samara+Costa+Rica",
     priceRange: "$$",
-    tags: ["Great Fish", "On the beach"],
+    tags: ["Great Fish", "On the Bgit each"],
     rating: "⭐⭐⭐"
   },
   {
