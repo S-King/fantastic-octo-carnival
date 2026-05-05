@@ -49,12 +49,12 @@ const restaurants = [
     rating: "⭐⭐⭐⭐⭐"
   },
   {
-    name: "Restaurante Bahía",
+    name: "Kiwi Fast Casual Salad Bar",
     description:
-      "Only tried once but a very cool spot for dinner on the beach and fish was amazing.",
-    url: "https://www.google.com/maps/search/?api=1&query=Restaurante+Bahia+Samara+Costa+Rica",
+      "Great healthy options from salads to smoothies. Perfect for a clean start to the day.",
+    url: "https://www.google.com/maps/search/?api=1&query=Kiwi+Saladbar+Samara+Costa+Rica",
     priceRange: "$$",
-    tags: ["Great Fish", "On the beach"],
+    tags: ["Best Health Food", "Smoothies", "Salads", "Healthy Bowls"],
     rating: "⭐⭐⭐⭐"
   },
   {
@@ -76,6 +76,15 @@ const restaurants = [
     rating: "⭐⭐⭐"
   },
   {
+    name: "Restaurante Bahía",
+    description:
+      "Only tried once but a very cool spot for dinner on the beach and fish was amazing.",
+    url: "https://www.google.com/maps/search/?api=1&query=Restaurante+Bahia+Samara+Costa+Rica",
+    priceRange: "$$",
+    tags: ["Great Fish", "On the beach"],
+    rating: "⭐⭐⭐"
+  },
+  {
     name: "Dos Gringos",
     description:
       "Microbrewery beers. Hit or miss on how many they have in stock.",
@@ -90,7 +99,7 @@ const restaurants = [
       "On the beach spot with good drinks and ceviche. Cool interior but sub par service.",
     url: "https://www.google.com/maps/search/?api=1&query=Locanda+Restuarant+Samara+Costa+Rica",
     priceRange: "$$",
-    tags: ["Great Breakfast", "On the beach"],
+    tags: ["Good Ceviche", "Good Cocktails", "Slow Service", "On the beach"],
     rating: "⭐⭐⭐"
   },
 ];
