@@ -5,13 +5,13 @@ import ScheduleAccordion from "../components/wedding/ScheduleAccordion";
 import TravelCalendar from "../components/wedding/TravelCalendar";
 
 const ceremonySchedule = [
-  { time: "3:00 PM", event: "Guest Arrival & Seating", detail: "Guests arrive at the beachfront venue" },
+  { time: "3:15 PM", event: "Guest Arrival & Seating", detail: "Guests arrive at the venue" },
   { time: "3:30 PM", event: "Ceremony Begins", detail: "Processional and exchange of vows" },
-  { time: "4:15 PM", event: "Cocktail Hour", detail: "Drinks and appetizers by the shore" },
-  { time: "5:30 PM", event: "Reception Dinner", detail: "Seated dinner under the stars" },
-  { time: "7:00 PM", event: "First Dance & Toasts", detail: "Speeches, cake cutting, and dancing" },
-  { time: "8:00 PM", event: "Open Dancing", detail: "Dance the night away with live music" },
-  { time: "11:00 PM", event: "Sparkler Send-Off", detail: "A magical farewell to end the evening" },
+  { time: "4:15 PM", event: "Cocktail Hour & Photos", detail: "Drinks and appetizers by the shore with group photos" },
+  { time: "5:45 PM", event: "Reception Dinner", detail: "Seated dinner at the clubhouse" },
+  { time: "7:15 PM", event: "Toasts", detail: "Speeches, cake cutting, and dancing" },
+  { time: "8:00 PM", event: "Hit the Town", detail: "Beach games and tiki bars!" },
+  { time: "8:00 PM+", event: "Return shuttles", detail: "Shuttles for returning to Las Ventanas every 2 hours" },
 ];
 
 export default function Schedules() {
