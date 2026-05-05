@@ -50,6 +50,7 @@
 import Landing from './pages/Landing';
 import Accommodations from './pages/Accommodations';
 import LocalAttractions from "./pages/LocalAttractions.jsx";
+import Restaurants from "./pages/Restaurants.jsx";
 import Maps from './pages/Maps';
 import Schedules from './pages/Schedules';
 import Registry from './pages/Registry';
@@ -60,6 +61,7 @@ export const PAGES = {
     "Landing": Landing,
     "Accommodations": Accommodations,
     "LocalAttractions": LocalAttractions,
+    "Restaurants": Restaurants,
     "Maps": Maps,
     "Schedules": Schedules,
     "Registry": Registry,
