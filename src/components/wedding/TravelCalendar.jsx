@@ -14,7 +14,10 @@ const travelers = [
   { name: "Kay&Alex", arrival: 17, departure: 24, color: "#8FA66E" },
   { name: "Britt&Elizabeth(Tentative)", arrival: 20, departure: 24, color: "#A67C6E" },
   { name: "Evan&Kacey", arrival: 15, departure: 23, color: "#8A7EA6" },
-  { name: "Rick&Julie", arrival: 17, departure: 24, color: "#8A7EA6" },
+  { name: "Rick&Julie", arrival: 17, departure: 24, color: "#391787" },
+  { name: "Nick", arrival: 20, departure: 25, color: "#237471" },
+  { name: "Emily", arrival: 19, departure: 23, color: "#b33a0f" },
+  { name: "Steve&Judy", arrival: 20, departure: 25, color: "#267636" },
 ];
 
 export default function TravelCalendar() {
