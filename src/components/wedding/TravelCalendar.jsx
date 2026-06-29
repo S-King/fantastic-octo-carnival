@@ -12,12 +12,17 @@ const travelers = [
   { name: "Stan&Victoria", arrival: 11, departure: 25, color: "#6E8FA6" },
   { name: "Thaddeus&Ashley", arrival: 20, departure: 23, color: "#6FA69A" },
   { name: "Kay&Alex", arrival: 17, departure: 24, color: "#8FA66E" },
-  { name: "Britt&Elizabeth(Tentative)", arrival: 20, departure: 24, color: "#A67C6E" },
+  { name: "Britt&Elizabeth", arrival: 20, departure: 24, color: "#A67C6E" },
+  { name: "Ryan&Abby", arrival: 20, departure: 24, color: "#9bbc3c" },
   { name: "Evan&Kacey", arrival: 15, departure: 23, color: "#8A7EA6" },
-  { name: "Rick&Julie", arrival: 17, departure: 24, color: "#391787" },
+  { name: "Rick&Julie", arrival: 15, departure: 24, color: "#391787" },
   { name: "Nick", arrival: 20, departure: 25, color: "#237471" },
   { name: "Emily", arrival: 20, departure: 23, color: "#b33a0f" },
   { name: "Steve&Judy", arrival: 20, departure: 25, color: "#267636" },
+  { name: "Kelly", arrival: 8, departure: 25, color: "#cb3cb4" },
+  { name: "Scott&Rosalyn+", arrival: 15, departure: 23, color: "#64ddcf" },
+  { name: "Seth&Natalie+", arrival: 15, departure: 23, color: "#3c54cb" },
+  { name: "Linda", arrival: 18, departure: 25, color: "#923ccb" },
 ];
 
 export default function TravelCalendar() {
