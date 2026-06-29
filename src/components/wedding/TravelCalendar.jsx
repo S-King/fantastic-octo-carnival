@@ -20,7 +20,7 @@ const travelers = [
   { name: "Emily", arrival: 20, departure: 23, color: "#b33a0f" },
   { name: "Steve&Judy", arrival: 20, departure: 25, color: "#267636" },
   { name: "Kelly", arrival: 8, departure: 25, color: "#cb3cb4" },
-  { name: "Scott&Rosalyn+", arrival: 15, departure: 23 color: "#64ddcf" },
+  { name: "Scott&Rosalyn+", arrival: 15, departure: 23, color: "#64ddcf" },
   { name: "Seth&Natalie+", arrival: 15, departure: 23, color: "#3c54cb" },
   { name: "Linda", arrival: 18, departure: 25, color: "#923ccb" },
 ];
