@@ -10,8 +10,8 @@ const ceremonySchedule = [
   { time: "4:15 PM", event: "Cocktail Hour & Photos", detail: "Drinks and appetizers by the shore with group photos" },
   { time: "5:45 PM", event: "Reception Dinner", detail: "Seated dinner at the clubhouse" },
   { time: "7:15 PM", event: "Toasts", detail: "Speeches, cake cutting, and dancing" },
-  { time: "8:00 PM", event: "Hit the Town", detail: "Beach games and tiki bars!" },
-  { time: "8:00 PM+", event: "Return shuttles", detail: "Shuttles for returning to Las Ventanas every 2 hours" },
+  { time: "8:00 PM", event: "DJ and Pool Party Reception", detail: "Music and fun at the infinity pool!" },
+  { time: "11:00 PM+", event: "DJ Finishes", detail: "Keep hanging by the pool or retire to the villas" },
 ];
 
 export default function Schedules() {
