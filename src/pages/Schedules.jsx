@@ -18,7 +18,7 @@ const ceremonySchedule = [
   {
     time: "4:15 PM",
     event: "Cocktail Hour & Photos",
-    detail: "Drinks and appetizers by the shore with group photos",
+    detail: "Drinks by the pool with group photos",
   },
   {
     time: "5:45 PM",
